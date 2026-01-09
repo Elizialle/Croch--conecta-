@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Primeiro commit do site Crochê Conecta"
+git branch -M main
+git remote add origin https://github.com/SEU_USUARIO/croche-conecta.git  # Substitua SEU_USUARIO pelo seu nome no GitHub
+git push -u origin main
